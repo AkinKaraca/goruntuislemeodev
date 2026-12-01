@@ -1,0 +1,16 @@
+Girdi,Filtre,Ortalama parlaklık,Ortalama komşu farkı,Orijinale göre RMSE
+Orijinal,Girdi,77.0247,11.3750,0.0000
+Orijinal,Low-pass,77.0247,9.2139,21.7589
+Orijinal,High-pass,0.0000,12.3732,99.4371
+Orijinal,Band-pass,0.0000,11.0791,98.7015
+Orijinal,Band-reject,77.0247,13.0306,24.8839
+Gauss gürültülü,Girdi,78.3639,28.1820,20.2987
+Gauss gürültülü,Low-pass,78.3639,9.5069,22.6224
+Gauss gürültülü,High-pass,0.0000,27.4768,101.2988
+Gauss gürültülü,Band-pass,0.0000,12.7587,99.0710
+Gauss gürültülü,Band-reject,78.3639,26.8287,30.9542
+Tuz-biber gürültülü,Girdi,82.0401,33.3420,48.0920
+Tuz-biber gürültülü,Low-pass,82.0401,10.5843,26.7706
+Tuz-biber gürültülü,High-pass,0.0000,35.3766,109.3498
+Tuz-biber gürültülü,Band-pass,0.0000,17.4699,100.8185
+Tuz-biber gürültülü,Band-reject,82.0401,38.5209,50.0965
