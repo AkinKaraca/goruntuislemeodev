@@ -1,0 +1,4 @@
+Yöntem,Ortanca süre (ms),Kapsama (%),Ortak piksel sayısı,MAE (px),RMSE (px),Bir pikselden büyük hata (%)
+SAD,46.296,99.95,82511,1.152,3.075,17.41
+SSD,45.401,99.95,82511,1.294,3.350,18.69
+ZNCC,347.923,99.95,82511,1.446,3.838,18.06

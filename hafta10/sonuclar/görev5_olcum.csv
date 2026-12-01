@@ -1,0 +1,4 @@
+Yöntem,Ortanca süre (ms),Tüm kapsama (%),Kenar kapsama (%),Ortak kenar pikseli,Ortak MAE (px),Ortak RMSE (px),Ortak Bad1 (%)
+Seyrek SAD,145.9617,13.5390,99.1396,10766,1.4574,3.5480,19.5337
+Yoğun blok SAD,55.7458,99.9479,99.9024,10766,1.1139,2.8533,15.5118
+OpenCV StereoSGBM,14.8074,96.5610,96.3544,10766,0.6702,2.0643,7.3658
