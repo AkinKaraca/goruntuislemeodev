@@ -1,0 +1,13 @@
+Dosya,Kaggle arşivindeki yol,Gözle kırmızı halka var,Tespit edilen çember sayısı
+01_speed_limit_30_Germany.jpg,dataset/speed_limit_30/Germany/000001.jpg,1,1
+02_stop_United_States.jpg,dataset/stop/United_States/000001.jpg,0,0
+03_speed_limit_50_United_Kingdom.jpg,dataset/speed_limit_50/United_Kingdom/000001.jpg,0,0
+04_road_work_Germany.jpg,dataset/road_work/Germany/000001.jpg,0,0
+05_speed_limit_80_Germany.jpg,dataset/speed_limit_80/Germany/000001.jpg,1,1
+06_speed_limit_30_United_States.jpg,dataset/speed_limit_30/United_States/000001.jpg,0,0
+07_speed_limit_30_United_Kingdom.jpg,dataset/speed_limit_30/United_Kingdom/000001.jpg,1,1
+08_go_straight_Germany.jpg,dataset/go_straight/Germany/000001.jpg,0,0
+09_speed_limit_50_Germany.jpg,dataset/speed_limit_50/Germany/000001.jpg,1,1
+10_stop_United_Kingdom.jpg,dataset/stop/United_Kingdom/000001.jpg,0,0
+11_speed_limit_80_United_Kingdom.jpg,dataset/speed_limit_80/United_Kingdom/000001.jpg,0,0
+12_pedestrian_crossing_United_States.jpg,dataset/pedestrian_crossing/United_States/000001.jpg,0,0

@@ -1,0 +1,7 @@
+Renkli BMP | 1000×1000 | 3 kanal | 24 bit/piksel | piksel verisi 3000000 bayt | dosya 3000054 bayt
+Başlık 54 bayt | palet ve ek alan 0 bayt | satır başına dolgu 0 bayt
+
+Gri BMP | 1000×1000 | 1 kanal | 8 bit/piksel | piksel verisi 1000000 bayt | dosya 1001078 bayt
+Başlık 54 bayt | palet ve ek alan 1024 bayt | satır başına dolgu 0 bayt
+
+Aynı çözünürlükte gri BMP dosyası %66.63 daha küçük. 8 bit BMP, gri düzeyler için renk paleti saklar.
