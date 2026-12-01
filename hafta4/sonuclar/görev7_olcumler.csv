@@ -1,0 +1,6 @@
+Yöntem,Medyan süre (ms),Kesinlik,Duyarlılık,F1,Tespit edilen piksel
+Prewitt,0.8658,0.2883,0.9449,0.4418,3035
+Sobel,0.6195,0.2929,0.9806,0.4511,3100
+Laplacian,0.3016,0.1635,1.0000,0.2810,5664
+7×7 LoG,1.3708,0.3342,1.0000,0.5009,2771
+OpenCV Canny,0.1353,0.7520,0.9989,0.8581,1230
