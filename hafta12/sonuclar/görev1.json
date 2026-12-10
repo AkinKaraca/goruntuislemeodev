@@ -1,0 +1,159 @@
+{
+  "harita_boyutu_yx": [
+    463,
+    683
+  ],
+  "sablon_ortalamasi": 127.0958044982699,
+  "sonuclar": [
+    {
+      "yontem": "TM_SQDIFF",
+      "optimum": "minimum",
+      "skor": 19128.0,
+      "sol_ust_xy": [
+        66,
+        396
+      ],
+      "merkez_xy": [
+        100,
+        430
+      ],
+      "cep": {
+        "satir": 3,
+        "sutun": 0,
+        "merkez_xy": [
+          100,
+          430
+        ],
+        "durum": "dolu"
+      },
+      "uzaklik_px": 0.0,
+      "dogru": true,
+      "yama_ortalamasi": 126.73334775086505
+    },
+    {
+      "yontem": "TM_SQDIFF_NORMED",
+      "optimum": "minimum",
+      "skor": 0.0002273374266223982,
+      "sol_ust_xy": [
+        66,
+        396
+      ],
+      "merkez_xy": [
+        100,
+        430
+      ],
+      "cep": {
+        "satir": 3,
+        "sutun": 0,
+        "merkez_xy": [
+          100,
+          430
+        ],
+        "durum": "dolu"
+      },
+      "uzaklik_px": 0.0,
+      "dogru": true,
+      "yama_ortalamasi": 126.73334775086505
+    },
+    {
+      "yontem": "TM_CCORR",
+      "optimum": "maksimum",
+      "skor": 84191776.0,
+      "sol_ust_xy": [
+        396,
+        176
+      ],
+      "merkez_xy": [
+        430,
+        210
+      ],
+      "cep": {
+        "satir": 1,
+        "sutun": 3,
+        "merkez_xy": [
+          430,
+          210
+        ],
+        "durum": "dolu"
+      },
+      "uzaklik_px": 0.0,
+      "dogru": true,
+      "yama_ortalamasi": 126.86115916955018
+    },
+    {
+      "yontem": "TM_CCORR_NORMED",
+      "optimum": "maksimum",
+      "skor": 0.9998879432678223,
+      "sol_ust_xy": [
+        66,
+        286
+      ],
+      "merkez_xy": [
+        100,
+        320
+      ],
+      "cep": {
+        "satir": 2,
+        "sutun": 0,
+        "merkez_xy": [
+          100,
+          320
+        ],
+        "durum": "dolu"
+      },
+      "uzaklik_px": 0.0,
+      "dogru": true,
+      "yama_ortalamasi": 126.6159169550173
+    },
+    {
+      "yontem": "TM_CCOEFF",
+      "optimum": "maksimum",
+      "skor": 9637302.0,
+      "sol_ust_xy": [
+        176,
+        176
+      ],
+      "merkez_xy": [
+        210,
+        210
+      ],
+      "cep": {
+        "satir": 1,
+        "sutun": 1,
+        "merkez_xy": [
+          210,
+          210
+        ],
+        "durum": "dolu"
+      },
+      "uzaklik_px": 0.0,
+      "dogru": true,
+      "yama_ortalamasi": 126.84948096885813
+    },
+    {
+      "yontem": "TM_CCOEFF_NORMED",
+      "optimum": "maksimum",
+      "skor": 0.9990969300270081,
+      "sol_ust_xy": [
+        66,
+        396
+      ],
+      "merkez_xy": [
+        100,
+        430
+      ],
+      "cep": {
+        "satir": 3,
+        "sutun": 0,
+        "merkez_xy": [
+          100,
+          430
+        ],
+        "durum": "dolu"
+      },
+      "uzaklik_px": 0.0,
+      "dogru": true,
+      "yama_ortalamasi": 126.73334775086505
+    }
+  ]
+}

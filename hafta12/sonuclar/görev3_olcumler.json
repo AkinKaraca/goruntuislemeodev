@@ -1,0 +1,218 @@
+{
+  "opencv_surumu": "5.0.0",
+  "numpy_surumu": "2.5.4",
+  "opencv_thread": 1,
+  "tekrar": 7,
+  "olcumler": [
+    {
+      "goruntu": "fikstur_A",
+      "yontem": "SSD",
+      "harita_boyutu_hw": [
+        463,
+        683
+      ],
+      "mutlak_fark_ortalama": 14.688829930007218,
+      "mutlak_fark_en_buyuk": 85.99999997019768,
+      "rmse": 18.397175033956145,
+      "numpy_medyan_ms": 81.0459,
+      "opencv_medyan_ms": 14.6211,
+      "numpy_en_iyi": {
+        "sol_ust_xy": [
+          66,
+          396
+        ],
+        "skor": 19140.000000029802
+      },
+      "opencv_en_iyi": {
+        "sol_ust_xy": [
+          66,
+          396
+        ],
+        "skor": 19128.0
+      }
+    },
+    {
+      "goruntu": "fikstur_A",
+      "yontem": "NCC",
+      "harita_boyutu_hw": [
+        463,
+        683
+      ],
+      "mutlak_fark_ortalama": 1.8285726096422422e-06,
+      "mutlak_fark_en_buyuk": 5.033406775199756e-05,
+      "rmse": 3.0062566240143993e-06,
+      "numpy_medyan_ms": 117.7794,
+      "opencv_medyan_ms": 20.9442,
+      "numpy_en_iyi": {
+        "sol_ust_xy": [
+          66,
+          396
+        ],
+        "skor": 0.9990960735641836
+      },
+      "opencv_en_iyi": {
+        "sol_ust_xy": [
+          66,
+          396
+        ],
+        "skor": 0.9990969300270081
+      }
+    },
+    {
+      "goruntu": "fikstur_B",
+      "yontem": "SSD",
+      "harita_boyutu_hw": [
+        463,
+        683
+      ],
+      "mutlak_fark_ortalama": 10.904641888107292,
+      "mutlak_fark_en_buyuk": 74.00000002980232,
+      "rmse": 13.782961051335956,
+      "numpy_medyan_ms": 74.6566,
+      "opencv_medyan_ms": 10.2085,
+      "numpy_en_iyi": {
+        "sol_ust_xy": [
+          506,
+          286
+        ],
+        "skor": 1241840.9999999702
+      },
+      "opencv_en_iyi": {
+        "sol_ust_xy": [
+          506,
+          286
+        ],
+        "skor": 1241848.0
+      }
+    },
+    {
+      "goruntu": "fikstur_B",
+      "yontem": "NCC",
+      "harita_boyutu_hw": [
+        463,
+        683
+      ],
+      "mutlak_fark_ortalama": 1.5036215775906326e-06,
+      "mutlak_fark_en_buyuk": 2.4040895870366952e-05,
+      "rmse": 2.0908862043748236e-06,
+      "numpy_medyan_ms": 163.5755,
+      "opencv_medyan_ms": 34.7248,
+      "numpy_en_iyi": {
+        "sol_ust_xy": [
+          506,
+          286
+        ],
+        "skor": 0.9597092125659306
+      },
+      "opencv_en_iyi": {
+        "sol_ust_xy": [
+          506,
+          286
+        ],
+        "skor": 0.9597089886665344
+      }
+    }
+  ],
+  "fikstur_B_cep_siralamasi": {
+    "k": 17,
+    "ssd": {
+      "dogru": 14,
+      "yanlis_cepler_rc": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "kacan_cepler_rc": [
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    "ncc": {
+      "dogru": 17,
+      "yanlis_cepler_rc": [],
+      "kacan_cepler_rc": []
+    }
+  },
+  "fikstur_B_duz_parca_sutun_ortalamalari": [
+    {
+      "sutun": 0,
+      "adet": 3,
+      "ortalama_parlaklik": 69.8587802768166,
+      "ssd": 18147670.666666657,
+      "ncc": 0.9352166960309733
+    },
+    {
+      "sutun": 1,
+      "adet": 4,
+      "ortalama_parlaklik": 85.31293252595155,
+      "ssd": 10227448.499999989,
+      "ncc": 0.9464419822127541
+    },
+    {
+      "sutun": 2,
+      "adet": 2,
+      "ortalama_parlaklik": 99.02605968858131,
+      "ssd": 5234482.499999985,
+      "ncc": 0.9520530324429289
+    },
+    {
+      "sutun": 3,
+      "adet": 2,
+      "ortalama_parlaklik": 108.61526816608998,
+      "ssd": 2836763.999999985,
+      "ncc": 0.9570991616834066
+    },
+    {
+      "sutun": 4,
+      "adet": 3,
+      "ortalama_parlaklik": 114.80190311418686,
+      "ssd": 1837407.666666637,
+      "ncc": 0.9570268566091293
+    },
+    {
+      "sutun": 5,
+      "adet": 3,
+      "ortalama_parlaklik": 108.34602076124567,
+      "ssd": 2946797.6666666665,
+      "ncc": 0.9550257166500568
+    }
+  ],
+  "fikstur_B_affin_isik_deneyi": {
+    "donusum": "I' = 1.10*I + 25 (float64, kirpma yok)",
+    "ssd_harita_ortalama_mutlak_degisim": 5271177.41070853,
+    "ncc_harita_en_buyuk_mutlak_degisim": 2.0341159312486923e-12,
+    "ssd_donusumden_sonra_en_iyi": {
+      "sol_ust_xy": [
+        286,
+        66
+      ],
+      "skor": 1384408.8299998343
+    },
+    "ncc_donusumden_sonra_en_iyi": {
+      "sol_ust_xy": [
+        506,
+        286
+      ],
+      "skor": 0.9597092125661532
+    }
+  }
+}

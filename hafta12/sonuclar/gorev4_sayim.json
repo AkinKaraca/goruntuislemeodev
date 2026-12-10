@@ -1,0 +1,397 @@
+{
+  "kolay": {
+    "esik": 0.8,
+    "islenen_kare": 600,
+    "cikti_video": "gorev4_konveyor_kolay.mp4",
+    "sayim": 19,
+    "beklenen_hedef": 19,
+    "dogru_hedef": 19,
+    "kacan_hedef": 0,
+    "yanlis_kare_pul": 0,
+    "yanlis_somun": 0,
+    "eslesmeyen_sayim": 0,
+    "kacan_hedef_kareleri": [],
+    "eslestirme_toleransi_kare": 6,
+    "gecisler": [
+      {
+        "iz": 1,
+        "kare": 115,
+        "merkez_xy": [
+          480,
+          270.0
+        ],
+        "skor": 0.996768,
+        "tur": "hedef",
+        "cevap_kare": 115
+      },
+      {
+        "iz": 2,
+        "kare": 142,
+        "merkez_xy": [
+          480,
+          272.0
+        ],
+        "skor": 0.996581,
+        "tur": "hedef",
+        "cevap_kare": 142
+      },
+      {
+        "iz": 3,
+        "kare": 177,
+        "merkez_xy": [
+          480,
+          270.0
+        ],
+        "skor": 0.99589,
+        "tur": "hedef",
+        "cevap_kare": 177
+      },
+      {
+        "iz": 4,
+        "kare": 207,
+        "merkez_xy": [
+          480,
+          266.0
+        ],
+        "skor": 0.997131,
+        "tur": "hedef",
+        "cevap_kare": 207
+      },
+      {
+        "iz": 5,
+        "kare": 241,
+        "merkez_xy": [
+          480,
+          269.0
+        ],
+        "skor": 0.99683,
+        "tur": "hedef",
+        "cevap_kare": 241
+      },
+      {
+        "iz": 6,
+        "kare": 260,
+        "merkez_xy": [
+          480,
+          270.0
+        ],
+        "skor": 0.997534,
+        "tur": "hedef",
+        "cevap_kare": 260
+      },
+      {
+        "iz": 7,
+        "kare": 284,
+        "merkez_xy": [
+          480,
+          269.0
+        ],
+        "skor": 0.997942,
+        "tur": "hedef",
+        "cevap_kare": 284
+      },
+      {
+        "iz": 8,
+        "kare": 319,
+        "merkez_xy": [
+          480,
+          274.0
+        ],
+        "skor": 0.997639,
+        "tur": "hedef",
+        "cevap_kare": 319
+      },
+      {
+        "iz": 9,
+        "kare": 344,
+        "merkez_xy": [
+          480,
+          270.0
+        ],
+        "skor": 0.996228,
+        "tur": "hedef",
+        "cevap_kare": 344
+      },
+      {
+        "iz": 10,
+        "kare": 361,
+        "merkez_xy": [
+          480,
+          269.0
+        ],
+        "skor": 0.995593,
+        "tur": "hedef",
+        "cevap_kare": 361
+      },
+      {
+        "iz": 11,
+        "kare": 394,
+        "merkez_xy": [
+          480,
+          269.0
+        ],
+        "skor": 0.997116,
+        "tur": "hedef",
+        "cevap_kare": 394
+      },
+      {
+        "iz": 12,
+        "kare": 419,
+        "merkez_xy": [
+          480,
+          275.0
+        ],
+        "skor": 0.997223,
+        "tur": "hedef",
+        "cevap_kare": 420
+      },
+      {
+        "iz": 13,
+        "kare": 439,
+        "merkez_xy": [
+          480,
+          274.0
+        ],
+        "skor": 0.995927,
+        "tur": "hedef",
+        "cevap_kare": 439
+      },
+      {
+        "iz": 14,
+        "kare": 466,
+        "merkez_xy": [
+          480,
+          270.0
+        ],
+        "skor": 0.99672,
+        "tur": "hedef",
+        "cevap_kare": 466
+      },
+      {
+        "iz": 15,
+        "kare": 497,
+        "merkez_xy": [
+          480,
+          268.0
+        ],
+        "skor": 0.997232,
+        "tur": "hedef",
+        "cevap_kare": 497
+      },
+      {
+        "iz": 16,
+        "kare": 519,
+        "merkez_xy": [
+          480,
+          267.0
+        ],
+        "skor": 0.997866,
+        "tur": "hedef",
+        "cevap_kare": 519
+      },
+      {
+        "iz": 17,
+        "kare": 545,
+        "merkez_xy": [
+          480,
+          268.0
+        ],
+        "skor": 0.997558,
+        "tur": "hedef",
+        "cevap_kare": 545
+      },
+      {
+        "iz": 18,
+        "kare": 574,
+        "merkez_xy": [
+          480,
+          265.0
+        ],
+        "skor": 0.997225,
+        "tur": "hedef",
+        "cevap_kare": 574
+      },
+      {
+        "iz": 19,
+        "kare": 598,
+        "merkez_xy": [
+          480,
+          273.0
+        ],
+        "skor": 0.996405,
+        "tur": "hedef",
+        "cevap_kare": 598
+      }
+    ]
+  },
+  "zor": {
+    "esik": 0.8,
+    "islenen_kare": 600,
+    "cikti_video": "gorev4_konveyor_zor.mp4",
+    "sayim": 14,
+    "beklenen_hedef": 14,
+    "dogru_hedef": 14,
+    "kacan_hedef": 0,
+    "yanlis_kare_pul": 0,
+    "yanlis_somun": 0,
+    "eslesmeyen_sayim": 0,
+    "kacan_hedef_kareleri": [],
+    "eslestirme_toleransi_kare": 6,
+    "gecisler": [
+      {
+        "iz": 1,
+        "kare": 113,
+        "merkez_xy": [
+          480,
+          265.0
+        ],
+        "skor": 0.917415,
+        "tur": "hedef",
+        "cevap_kare": 113
+      },
+      {
+        "iz": 2,
+        "kare": 124,
+        "merkez_xy": [
+          480,
+          255.0
+        ],
+        "skor": 0.906635,
+        "tur": "hedef",
+        "cevap_kare": 125
+      },
+      {
+        "iz": 3,
+        "kare": 164,
+        "merkez_xy": [
+          480,
+          271.0
+        ],
+        "skor": 0.973315,
+        "tur": "hedef",
+        "cevap_kare": 164
+      },
+      {
+        "iz": 4,
+        "kare": 192,
+        "merkez_xy": [
+          480,
+          259.0
+        ],
+        "skor": 0.971214,
+        "tur": "hedef",
+        "cevap_kare": 192
+      },
+      {
+        "iz": 5,
+        "kare": 209,
+        "merkez_xy": [
+          480,
+          265.0
+        ],
+        "skor": 0.887806,
+        "tur": "hedef",
+        "cevap_kare": 209
+      },
+      {
+        "iz": 6,
+        "kare": 242,
+        "merkez_xy": [
+          480,
+          278.0
+        ],
+        "skor": 0.956615,
+        "tur": "hedef",
+        "cevap_kare": 242
+      },
+      {
+        "iz": 7,
+        "kare": 261,
+        "merkez_xy": [
+          480,
+          272.0
+        ],
+        "skor": 0.884772,
+        "tur": "hedef",
+        "cevap_kare": 261
+      },
+      {
+        "iz": 8,
+        "kare": 292,
+        "merkez_xy": [
+          480,
+          263.0
+        ],
+        "skor": 0.978399,
+        "tur": "hedef",
+        "cevap_kare": 292
+      },
+      {
+        "iz": 9,
+        "kare": 364,
+        "merkez_xy": [
+          480,
+          276.0
+        ],
+        "skor": 0.9455,
+        "tur": "hedef",
+        "cevap_kare": 364
+      },
+      {
+        "iz": 10,
+        "kare": 396,
+        "merkez_xy": [
+          480,
+          272.0
+        ],
+        "skor": 0.887898,
+        "tur": "hedef",
+        "cevap_kare": 396
+      },
+      {
+        "iz": 11,
+        "kare": 412,
+        "merkez_xy": [
+          480,
+          278.0
+        ],
+        "skor": 0.960022,
+        "tur": "hedef",
+        "cevap_kare": 412
+      },
+      {
+        "iz": 12,
+        "kare": 443,
+        "merkez_xy": [
+          480,
+          273.0
+        ],
+        "skor": 0.976968,
+        "tur": "hedef",
+        "cevap_kare": 443
+      },
+      {
+        "iz": 13,
+        "kare": 482,
+        "merkez_xy": [
+          480,
+          273.0
+        ],
+        "skor": 0.884689,
+        "tur": "hedef",
+        "cevap_kare": 482
+      },
+      {
+        "iz": 14,
+        "kare": 573,
+        "merkez_xy": [
+          480,
+          272.0
+        ],
+        "skor": 0.953634,
+        "tur": "hedef",
+        "cevap_kare": 573
+      }
+    ]
+  }
+}
